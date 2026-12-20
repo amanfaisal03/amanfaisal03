@@ -2,9 +2,11 @@
 
 **Software Engineer | AI & Backend Development**
 
-I mainly work with Python, building backend systems, AI-powered applications, and data pipelines.
+I enjoy turning ideas into meaningful products that solve real-world problems and make a positive impact.
 
-I'm interested in software engineering, system design, and building scalable and maintainable applications. Currently, I'm expanding my skills in full-stack development.
+I mainly work with Python, building backend systems and AI-powered applications.
+
+I'm interested in system design, exploring new technologies, and building scalable and maintainable software.
 
 ## Tech Stack
 
