@@ -1,85 +1,34 @@
 # Hi, I'm Aman
 
-I'm a Software Engineer 
+**Software Engineer | AI & Backend Development**
 
-I mainly work with Python and backend development, and I also have experience building AI-powered applications and data-driven systems.
+I mainly work with Python, building backend systems, AI-powered applications, and data pipelines.
 
-I enjoy building things, understanding how they work, and improving them step by step.
+I'm interested in software engineering, system design, and building scalable and maintainable applications. Currently, I'm expanding my skills in full-stack development.
 
----
+## Tech Stack
 
-## Featured Projects
-
-### Educational Platform
-Backend project I'm currently building to improve my software engineering and backend skills.
-
-**Tech:** Python, FastAPI, SQLAlchemy, PostgreSQL, Alembic
-
-Working on:
-- Authentication & authorization
-- Database design
-- OOP & SOLID
-- Dependency Injection
-- Database migrations
-
----
-
-### AI-Powered Video Dubbing & Translation
-
-An end-to-end pipeline for translating and dubbing English videos into Arabic.
-
-**Tech:** Python, ASR, LLMs, Audio/Video Processing
-
-Worked on:
-- Speech-to-text
-- Translation
-- AI-based speech processing
-- Audio/video synchronization
-
----
-
-### Educational AI Chatbot
-
-A multi-agent educational chatbot built for an e-learning platform.
-
-**Tech:** Python, FastAPI, LLMs, RAG, Qdrant, PostgreSQL, Docker
-
-Worked on:
-- RAG-based responses
-- Agent orchestration
-- Tool/function calling
-- Semantic search
-- Backend APIs
-- LLM evaluation
-
----
+- **Languages:** Python, SQL
+- **Backend:** FastAPI, REST APIs, SQLAlchemy, Alembic
+- **Databases:** PostgreSQL, MongoDB, Redis, Qdrant, pgvector
+- **AI:** Machine Learning, Deep Learning, NLP, LLMs, RAG, AI Agents, Langfuse
+- **Data Engineering:** ETL, CDC, Elasticsearch
+- **Tools:** Docker, Git, Linux, Celery
 
 ## Experience
 
-**Software Engineer / Data Scientist — JoAcademy / ULA**  
-2025 – Present
+- AI Engineer / Backend Developer — JoAcademy / ULA
+- AI Developer — Design Hub
 
-Working on backend services, data pipelines, and AI-powered educational applications.
+## Training
 
-**AI Developer — Design Hub**  
-2024 – 2025
+- AI Trainee — Alchemy Tech AI (Remote, USA)
+- AI & Machine Learning Trainee — SHAI AI
 
-Worked on an AI-powered chatbot and contributed to application development and AI integration.
+## Projects
 
----
+You can explore my projects in my repositories 
 
-## Education
+## Contact
 
-**B.Sc. in Data Science & Artificial Intelligence**  
-Yarmouk University · 2021 – 2025
-
----
-
-## A little more about me
-
-- Interested in backend engineering and AI
-- Currently focusing more on software engineering fundamentals
-- Learning by building real projects
-- Always trying to write cleaner and more maintainable code
-
-
+- Email: amanalobaytha@gmail.com
